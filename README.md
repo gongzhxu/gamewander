@@ -20,6 +20,11 @@ phototoolkit/
   index.html                # 证件照小匠介绍页
   support/index.html        # 常见问题与联系邮箱
   privacy/index.html        # 隐私政策
+soulplanet/
+  index.html                # SoulPlanet 性格测试宇宙
+  images/                   # 中英文模拟器截图和图标
+  support/index.html        # 技术支持
+  privacy/index.html        # 隐私政策
 assets/style.css            # 共享样式
 ```
 
@@ -56,6 +61,14 @@ assets/style.css            # 共享样式
 | 营销网址 | `https://gongzhxu.github.io/gamewander/phototoolkit/` |
 | 技术支持 | `https://gongzhxu.github.io/gamewander/phototoolkit/support/` |
 | 隐私政策 | `https://gongzhxu.github.io/gamewander/phototoolkit/privacy/` |
+
+**SoulPlanet（性格测试宇宙）**
+
+| 字段 | 中文地址，英文请追加 `?lang=en` |
+| --- | --- |
+| 营销网址 | `https://gongzhxu.github.io/gamewander/soulplanet/` |
+| 技术支持 | `https://gongzhxu.github.io/gamewander/soulplanet/support/` |
+| 隐私政策 | `https://gongzhxu.github.io/gamewander/soulplanet/privacy/` |
 
 > 页面默认显示简体中文，带 `?lang=en` 时显示英文，与 App Store Connect 的双语字段一一对应。
 
