@@ -1,0 +1,32 @@
+.decide {
+  background: radial-gradient(ellipse at 88% 8%, #a88dff 0, transparent 52%),
+              linear-gradient(125deg, #42259e, #6847dc);
+}
+.decide .app-name {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+  font-weight: 700;
+}
+.decide .app-name img { border-radius: 22%; }
+.decide h1 { font-size: clamp(36px, 5vw, 64px); line-height: 1.16; }
+.decide .sub { color: #f4eeff; }
+.decide .btn:not(.ghost) { background: #ffda65; color: #251c41; }
+.decide .btn:not(.ghost):hover { background: #ffe99e; }
+.decide .game-hero-visual { display: flex; }
+.decide .shot { width: min(52%, 240px); border-radius: 10% / 5%; }
+.shots { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.shot a { display: block; }
+.benefits { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.benefits h2 { margin-top: 0; }
+@media (max-width: 800px) {
+  .decide { padding: 48px 0 58px; }
+  .decide .shot { width: min(48%, 175px); }
+  .benefits { grid-template-columns: 1fr; gap: 20px; }
+  .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; }
+}
+@media (max-width: 640px) {
+  .decide-page .nav-row { flex-wrap: wrap; height: auto; min-height: 64px; padding-block: 8px; gap: 4px; }
+  .decide-page .nav { flex-wrap: wrap; }
+}

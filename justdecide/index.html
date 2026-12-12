@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>我来定 · My Decide — 选择困难？转一下，帮你决定</title>
-  <meta name="description" content="我来定（My Decide）：六种决策方式（抛硬币、随机选择、幸运转盘、二选一、直觉测试、掷骰子），告别选择困难。" />
+  <title>我来定 · My Decide — 幸运扭蛋、擂台赛与抛硬币</title>
+  <meta name="description" content="我来定 1.1.0 预览。用八种玩法解决日常选择，免费玩幸运扭蛋、擂台赛、抛硬币和今日挑战。查看中英文截图与 Pro 买断内容。" />
   <link rel="stylesheet" href="../assets/style.css" />
+  <link rel="stylesheet" href="decide.css" />
   <link rel="icon" href="images/app-icon.png" />
   <script>
     (function () {
@@ -21,7 +22,7 @@
   </script>
 </head>
 
-<body>
+<body class="decide-page">
   <header class="site-header">
     <div class="container nav-row">
       <a class="brand" href="../">
@@ -44,76 +45,92 @@
   </header>
 
   <main>
-    <section class="hero app-hero" id="top">
-      <div class="container">
-        <img class="app-icon" src="images/app-icon.png" alt="我来定 应用图标" width="120" height="120" />
-        <h1>我来定 · My Decide</h1>
-        <p class="tagline zh">选择困难？转一下，帮你决定</p>
-        <p class="tagline en">Torn? Just Decide.</p>
-        <p class="sub zh">六种决策方式，一个 App 搞定：抛硬币、随机选择、幸运转盘、二选一、直觉测试、掷骰子。所有决定只保存在本机，不上传云端，保护隐私。</p>
-        <p class="sub en">Six ways to decide in one app: Coin Flip, Random Pick, Lucky Wheel, This or That, Intuition Test, and Roll Dice. Every decision stays on your device.</p>
-        <div class="cta">
-          <a class="btn zh" href="#screenshots">看看界面 ↓</a>
-          <a class="btn en" href="#screenshots">See screenshots ↓</a>
+    <section class="game-hero decide" id="top">
+      <div class="container game-hero-grid">
+        <div class="game-hero-copy">
+          <div class="app-name">
+            <img src="images/app-icon.png" alt="" width="64" height="64" />
+            <span class="zh">我来定 · 1.1.0 预览</span>
+            <span class="en">My Decide · 1.1.0 preview</span>
+          </div>
+          <h1 class="zh">今晚吃什么？<br />抽个扭蛋吧。</h1>
+          <h1 class="en">What’s for dinner?<br />Draw a capsule.</h1>
+          <p class="sub zh">火锅、烤肉还是日料？把想吃的放进扭蛋机，转一下就有答案。想自己挑，就让它们上擂台，两两对决。</p>
+          <p class="sub en">Hotpot, BBQ or noodles? Put your choices in the capsule machine and let it pick. Want the final say? Play Showdown and pick a favorite each round.</p>
+          <div class="cta">
+            <a class="btn" href="https://apps.apple.com/app/id6805116569"><span class="zh">在 App Store 查看</span><span class="en">View on the App Store</span></a>
+            <a class="btn ghost" href="#screenshots"><span class="zh">看新版截图 ↓</span><span class="en">See screenshots ↓</span></a>
+          </div>
+        </div>
+        <div class="game-hero-visual" aria-hidden="true">
+          <img class="shot shot-a zh" src="images/zh-Hans-home.webp" alt="" />
+          <img class="shot shot-b zh" src="images/zh-Hans-capsule.webp" alt="" />
+          <img class="shot shot-a en" src="images/en-home.webp" alt="" />
+          <img class="shot shot-b en" src="images/en-capsule.webp" alt="" />
         </div>
       </div>
     </section>
 
-    <section class="section" id="features">
-      <div class="container" style="max-width: 760px;">
-        <h2 class="zh" style="text-align:center;">你可以获得</h2>
-        <h2 class="en" style="text-align:center;">What you get</h2>
-        <ul class="zh">
-          <li>六种决策方式，一键开始</li>
-          <li>支持 9 种语言，跟随系统</li>
-          <li>决策历史按天归档</li>
-          <li>常用纠结存成模板</li>
-          <li>内置内容安全提示</li>
-        </ul>
-        <ul class="en">
-          <li>Six decision methods, one tap to start</li>
-          <li>9 languages, follows your system</li>
-          <li>History grouped by day</li>
-          <li>Save frequent dilemmas as templates</li>
-          <li>Built-in safety notice</li>
-        </ul>
-
-        <h2 class="zh" style="margin-top:32px;">解锁 Pro</h2>
-        <h2 class="en" style="margin-top:32px;">Unlock Pro</h2>
-        <p class="zh">免费下载，内含一次性买断「我来定 Pro」：解锁随机选择、幸运转盘、二选一、直觉测试，以及决策模板和完整历史。一次购买，永久解锁。</p>
-        <p class="en">Free to download, with a one-time "My Decide Pro" purchase to unlock Random Pick, Lucky Wheel, This or That, Intuition Test, plus decision templates and full history. Buy once, unlock forever.</p>
-      </div>
-    </section>
-
-    <section class="section alt" id="screenshots">
+    <section class="section" id="screenshots">
       <div class="container">
         <div class="section-head">
-          <div class="kicker zh">界面预览</div>
-          <div class="kicker en">Screenshots</div>
-          <h2 class="zh">一睹为快</h2>
-          <h2 class="en">A quick look</h2>
+          <div class="kicker zh">免费玩法</div>
+          <div class="kicker en">Free to play</div>
+          <h2 class="zh">今天，换个方式做决定</h2>
+          <h2 class="en">Pick a way to choose</h2>
+          <p class="zh">每天三项挑战，接受结果就能记录进度。也可以自由开玩，随时换主题、改选项。</p>
+          <p class="en">Three challenges refresh each day. Accept a result to record your progress, or play freely with your own choices.</p>
         </div>
         <div class="shots">
           <figure class="shot">
-            <img src="images/screenshot1.png" alt="我来定 界面截图 1" loading="lazy" />
-            <figcaption class="zh">界面预览 1</figcaption>
-            <figcaption class="en">Screenshot 1</figcaption>
+            <a class="zh" href="images/zh-Hans-home.webp"><img src="images/zh-Hans-home.webp" alt="今日挑战 · 每天零点刷新" width="780" height="1695" loading="lazy" /></a>
+            <figcaption class="zh">今日挑战 · 每天零点刷新</figcaption>
+            <a class="en" href="images/en-home.webp"><img src="images/en-home.webp" alt="Daily challenge · Resets at midnight" width="780" height="1695" loading="lazy" /></a>
+            <figcaption class="en">Daily challenge · Resets at midnight</figcaption>
           </figure>
           <figure class="shot">
-            <img src="images/screenshot2.png" alt="我来定 界面截图 2" loading="lazy" />
-            <figcaption class="zh">界面预览 2</figcaption>
-            <figcaption class="en">Screenshot 2</figcaption>
+            <a class="zh" href="images/zh-Hans-capsule.webp"><img src="images/zh-Hans-capsule.webp" alt="幸运扭蛋 · 放入 2–12 个选项" width="780" height="1695" loading="lazy" /></a>
+            <figcaption class="zh">幸运扭蛋 · 放入 2–12 个选项</figcaption>
+            <a class="en" href="images/en-capsule.webp"><img src="images/en-capsule.webp" alt="Capsule Draw · Add 2–12 choices" width="780" height="1695" loading="lazy" /></a>
+            <figcaption class="en">Capsule Draw · Add 2–12 choices</figcaption>
           </figure>
           <figure class="shot">
-            <img src="images/screenshot3.png" alt="我来定 界面截图 3" loading="lazy" />
-            <figcaption class="zh">界面预览 3</figcaption>
-            <figcaption class="en">Screenshot 3</figcaption>
+            <a class="zh" href="images/zh-Hans-showdown.webp"><img src="images/zh-Hans-showdown.webp" alt="擂台赛 · 两两对决，选出最爱" width="780" height="1695" loading="lazy" /></a>
+            <figcaption class="zh">擂台赛 · 两两对决，选出最爱</figcaption>
+            <a class="en" href="images/en-showdown.webp"><img src="images/en-showdown.webp" alt="Showdown · Pick a winner in each pair" width="780" height="1695" loading="lazy" /></a>
+            <figcaption class="en">Showdown · Pick a winner in each pair</figcaption>
+          </figure>
+          <figure class="shot">
+            <a class="zh" href="images/zh-Hans-coin.webp"><img src="images/zh-Hans-coin.webp" alt="抛硬币 · 三局两胜或五局三胜" width="780" height="1695" loading="lazy" /></a>
+            <figcaption class="zh">抛硬币 · 三局两胜或五局三胜</figcaption>
+            <a class="en" href="images/en-coin.webp"><img src="images/en-coin.webp" alt="Coin Flip · Best of three or five" width="780" height="1695" loading="lazy" /></a>
+            <figcaption class="en">Coin Flip · Best of three or five</figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <section class="section alt" id="links">
+    <section class="section alt" id="features">
+      <div class="container benefits">
+        <div>
+          <h2 class="zh">免费使用</h2>
+          <h2 class="en">Included for free</h2>
+          <p class="zh">幸运扭蛋、擂台赛、抛硬币和今日挑战均可免费玩。抛硬币支持自动连抛，擂台赛可以撤回上一步。历史页可查看最近三条决定。</p>
+          <p class="en">Play Capsule Draw, Showdown, Coin Flip and the daily challenges. Turn on automatic flips, undo your last pick in Showdown and revisit your three latest decisions.</p>
+          <p class="zh">支持九种语言，无需注册。决定和挑战进度保存在本机。</p>
+          <p class="en">Nine languages, no sign-up. Decisions and daily progress stay on your device.</p>
+        </div>
+        <div>
+          <h2>My Decide Pro</h2>
+          <p class="zh">在 App 内一次性买断，解锁另外五种玩法，包括幸运转盘、刮刮卡、求签、二选一和直觉测试。转盘还支持自动淘汰赛。</p>
+          <p class="en">A one-time in-app purchase unlocks five more ways to decide. Try Lucky Wheel with automatic knockout rounds, Scratch Card, Fortune Draw, This or That and Intuition Test.</p>
+          <p class="zh">同时解锁完整历史和自定义模板。无订阅，不自动续费。</p>
+          <p class="en">Pro also includes full history and custom templates. No subscription or auto-renewal.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="links">
       <div class="container" style="max-width: 760px;">
         <div class="section-head">
           <div class="kicker zh">支持</div>
@@ -122,7 +139,7 @@
           <h2 class="en">Need help?</h2>
         </div>
         <p class="zh" style="text-align:center;">
-          <a href="./support/">技术支持</a> · <a href="./privacy/">隐私政策</a>
+          <a href="./support/?lang=zh-Hans">技术支持</a> · <a href="./privacy/?lang=zh-Hans">隐私政策</a>
         </p>
         <p class="en" style="text-align:center;">
           <a href="./support/?lang=en">Support</a> · <a href="./privacy/?lang=en">Privacy Policy</a>
@@ -141,9 +158,9 @@
       <div class="footer-links">
         <a href="../" class="zh">首页</a><a href="../" class="en">Home</a>
         <span class="footer-dot">·</span>
-        <a href="./support/" class="zh">技术支持</a><a href="./support/" class="en">Support</a>
+        <a href="./support/?lang=zh-Hans" class="zh">技术支持</a><a href="./support/?lang=zh-Hans" class="en">Support</a>
         <span class="footer-dot">·</span>
-        <a href="./privacy/" class="zh">隐私政策</a><a href="./privacy/" class="en">Privacy</a>
+        <a href="./privacy/?lang=zh-Hans" class="zh">隐私政策</a><a href="./privacy/?lang=zh-Hans" class="en">Privacy</a>
       </div>
       <div class="footer-meta">
         <a href="mailto:gongzhxu@gmail.com">gongzhxu@gmail.com</a>
