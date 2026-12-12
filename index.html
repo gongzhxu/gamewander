@@ -21,7 +21,7 @@
   </script>
 </head>
 
-<body>
+<body class="portfolio">
   <header class="site-header">
     <div class="container nav-row">
       <a class="brand" href="./">
@@ -55,6 +55,29 @@
 
         <div class="games-carousel">
           <div class="games-grid" id="gamesGrid">
+          <div class="game-card" id="petlife">
+            <a class="icon" href="./petlife/"><img src="petlife/images/icon.png" alt="PetLife"></a>
+            <div class="body">
+              <a class="card-title" href="./petlife/">
+                <div class="title-row">
+                  <h3>PetLife</h3>
+                  <span class="tagline"><span class="zh">宠物小屋</span><span class="en">Pocket pets</span></span>
+                </div>
+              </a>
+              <p class="desc zh">从十二生肖到小熊猫，挑一只伙伴带回小屋。喂它吃饭，陪它长大，或一起专注 25 分钟。</p>
+              <p class="desc en">Bring home a zodiac animal or a red panda. Watch them grow and settle in for a 25-minute focus session.</p>
+              <div class="chips">
+                <span class="chip zh">90 位伙伴</span><span class="chip en">90 pets</span>
+                <span class="chip zh">日常养成</span><span class="chip en">Daily care</span>
+                <span class="chip zh">专注陪伴</span><span class="chip en">Focus timer</span>
+              </div>
+              <div class="actions">
+                <a href="./petlife/"><span class="zh">介绍与截图</span><span class="en">Screenshots</span></a>
+                <a href="./petlife/support/"><span class="zh">技术支持</span><span class="en">Support</span></a>
+                <a href="./petlife/privacy/"><span class="zh">隐私政策</span><span class="en">Privacy</span></a>
+              </div>
+            </div>
+          </div>
           <div class="game-card" id="driveaway">
             <a class="icon" href="./driveaway/"><img src="driveaway/images/grove.webp" alt="晴风小镇 · Breezy Town"></a>
             <div class="body">
@@ -275,19 +298,19 @@
       var html = document.documentElement;
       var KEY = "gw_lang";
       var toggle = document.querySelector(".lang-toggle");
-      function updateTownLinks() {
-        document.querySelectorAll("#driveaway a").forEach(function (link) {
+      function updateAppLinks() {
+        document.querySelectorAll("#driveaway a, #petlife a").forEach(function (link) {
           var url = new URL(link.href);
           url.searchParams.set("lang", html.lang);
           link.href = url.href;
         });
       }
-      updateTownLinks();
+      updateAppLinks();
       if (toggle) {
         toggle.addEventListener("click", function () {
           var next = html.lang === "en" ? "zh-Hans" : "en";
           html.lang = next;
-          updateTownLinks();
+          updateAppLinks();
           try { localStorage.setItem(KEY, next); } catch (e) {}
         });
       }

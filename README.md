@@ -8,6 +8,7 @@ GameWander 的 GitHub Pages 官网：介绍旗下小游戏，并提供各 App �
 
 ```
 index.html                  # 首页：介绍所有游戏
+petlife/                    # PetLife 宠物养成与专注陪伴，中英文截图、支持和隐私政策
 driveaway/
   index.html                # 晴风小镇（Breezy Town）开发预览与游戏相册
   images/                   # iPhone 模拟器截图和游戏素材
@@ -40,6 +41,14 @@ assets/style.css            # 共享样式
 3. 保存后等待部署完成（约 1 分钟）。
 
 ## App Store 里填写的网址
+
+**PetLife**
+
+| 字段 | 中文地址，英文请追加 `?lang=en` |
+| --- | --- |
+| 介绍与截图 | `https://gongzhxu.github.io/gamewander/petlife/` |
+| 技术支持 | `https://gongzhxu.github.io/gamewander/petlife/support/` |
+| 隐私政策 | `https://gongzhxu.github.io/gamewander/petlife/privacy/` |
 
 **晴风小镇（DriveAway / Breezy Town）**
 
