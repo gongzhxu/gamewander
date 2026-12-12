@@ -8,6 +8,11 @@ GameWander 的 GitHub Pages 官网：介绍旗下小游戏，并提供各 App �
 
 ```
 index.html                  # 首页：介绍所有游戏
+driveaway/
+  index.html                # 晴风小镇（Breezy Town）开发预览与游戏相册
+  images/                   # iPhone 模拟器截图和游戏素材
+  support/index.html        # 技术支持
+  privacy/index.html        # 隐私政策
 teascore/
   index.html                # TeaScore 介绍页（营销网址）
   support/index.html        # TeaScore 技术支持
@@ -35,6 +40,14 @@ assets/style.css            # 共享样式
 3. 保存后等待部署完成（约 1 分钟）。
 
 ## App Store 里填写的网址
+
+**晴风小镇（DriveAway / Breezy Town）**
+
+| 字段 | 中文地址，英文请追加 `?lang=en` |
+| --- | --- |
+| 介绍与截图 | `https://gongzhxu.github.io/gamewander/driveaway/` |
+| 技术支持 | `https://gongzhxu.github.io/gamewander/driveaway/support/` |
+| 隐私政策 | `https://gongzhxu.github.io/gamewander/driveaway/privacy/` |
 
 | 字段 | 网址 |
 | --- | --- |

@@ -55,6 +55,29 @@
 
         <div class="games-carousel">
           <div class="games-grid" id="gamesGrid">
+          <div class="game-card" id="driveaway">
+            <a class="icon" href="./driveaway/"><img src="driveaway/images/grove.webp" alt="晴风小镇 · Breezy Town"></a>
+            <div class="body">
+              <a class="card-title" href="./driveaway/">
+                <div class="title-row">
+                  <h3><span class="zh">晴风小镇</span><span class="en">Breezy Town</span></h3>
+                  <span class="tagline">DriveAway</span>
+                </div>
+              </a>
+              <p class="desc zh">开发预览 · 出门救一只柯基，搭小巴去海边捡贝壳，再钻进树屋，给自己下一场雪。</p>
+              <p class="desc en">In development · Rescue a corgi, catch a bus to the beach and make it snow from your treehouse.</p>
+              <div class="chips">
+                <span class="chip zh">自由探索</span><span class="chip en">Explore</span>
+                <span class="chip zh">星图解谜</span><span class="chip en">Star puzzles</span>
+                <span class="chip zh">局域网同游</span><span class="chip en">Local multiplayer</span>
+              </div>
+              <div class="actions">
+                <a href="./driveaway/"><span class="zh">介绍与截图</span><span class="en">Screenshots</span></a>
+                <a href="./driveaway/support/"><span class="zh">技术支持</span><span class="en">Support</span></a>
+                <a href="./driveaway/privacy/"><span class="zh">隐私政策</span><span class="en">Privacy</span></a>
+              </div>
+            </div>
+          </div>
           <div class="game-card">
             <a class="icon" href="./teascore/"><img src="teascore/images/app-icon.png" alt="TeaScore 应用图标" /></a>
             <div class="body">
@@ -252,10 +275,19 @@
       var html = document.documentElement;
       var KEY = "gw_lang";
       var toggle = document.querySelector(".lang-toggle");
+      function updateTownLinks() {
+        document.querySelectorAll("#driveaway a").forEach(function (link) {
+          var url = new URL(link.href);
+          url.searchParams.set("lang", html.lang);
+          link.href = url.href;
+        });
+      }
+      updateTownLinks();
       if (toggle) {
         toggle.addEventListener("click", function () {
           var next = html.lang === "en" ? "zh-Hans" : "en";
           html.lang = next;
+          updateTownLinks();
           try { localStorage.setItem(KEY, next); } catch (e) {}
         });
       }

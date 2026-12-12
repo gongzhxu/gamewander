@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-zh="晴风小镇 | GameWander" data-en="Breezy Town | GameWander">晴风小镇 | GameWander</title>
+  <meta name="description" content="晴风小镇（DriveAway）是一款 iOS 自由探索游戏。在街口救柯基、去海边捡贝壳，或躲进森林树屋观星。浏览九张游戏截图。">
+  <link rel="icon" href="./images/grove.webp">
+  <link rel="stylesheet" href="./../assets/style.css">
+  <link rel="stylesheet" href="./town.css">
+  <script defer src="./town.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" data-page href="./../"><img src="./images/shuttle.webp" width="44" height="44" alt="">GameWander</a>
+      <nav class="nav">
+        <a data-page href="./" aria-current="page"><span class="zh">游戏介绍</span><span class="en">Game</span></a>
+        <a data-page href="./support/"><span class="zh">技术支持</span><span class="en">Support</span></a>
+        <a data-page href="./privacy/"><span class="zh">隐私政策</span><span class="en">Privacy</span></a>
+        <button class="lang-toggle" type="button" aria-label="切换语言 / Switch language"><span class="zh">EN</span><span class="en">中文</span></button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="cover">
+      <div class="container welcome">
+        <div class="pitch">
+          <div class="stamp"><span class="zh">开发预览</span><span class="en">In development</span> · iOS 17+</div>
+          <h1><span class="zh">晴风小镇</span><span class="en">Breezy Town</span></h1>
+          <p class="subtitle zh">本来只想出门买个面包。</p>
+          <p class="subtitle en">You only went out for bread.</p>
+          <p class="zh">路口救了只柯基，顺手搭上郊游小巴。等想起面包，你已经在森林树屋里，给自己下了一场雪。</p>
+          <p class="en">Then you freed a corgi and hopped on a passing bus. By the time you remembered the bread, you were in a treehouse making it snow.</p>
+          <a class="explore" href="#screens"><span class="zh">翻看游戏截图</span><span class="en">See screenshots</span> <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="grove" aria-hidden="true">
+          <img src="images/grove.webp" width="768" height="768" alt="" fetchpriority="high">
+          <img src="images/shuttle.webp" width="300" height="300" alt="">
+        </div>
+      </div>
+    </section>
+    <section class="container album" id="screens">
+      <div class="album-head">
+        <div>
+          <h2><span class="zh">小镇相册</span><span class="en">Around town</span></h2>
+          <p class="zh">iPhone 模拟器截图 · 点开看大图</p><p class="en">Captured in the iPhone simulator · Tap to enlarge</p>
+        </div>
+        <div class="controls">
+          <button data-step="-1" aria-label="上一张 / Previous">←</button>
+          <button data-step="1" aria-label="下一张 / Next">→</button>
+        </div>
+      </div>
+      <div class="roll">
+        <figure>
+          <a href="images/tree-lodge.webp"><img src="images/tree-lodge.webp" width="640" height="1392" alt="星光树屋 · Starlight Treehouse" loading="lazy"></a>
+          <figcaption>
+            <h3><span class="zh">星光树屋</span><span class="en">Starlight Treehouse</span></h3>
+            <p class="zh">点床小睡一会儿，醒来就换了时辰。</p><p class="en">Take a nap and wake up to a new time of day.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <a href="images/beach-walk.webp"><img src="images/beach-walk.webp" width="640" height="1392" alt="贝壳海滩 · Seashell Beach" loading="lazy"></a>
+          <figcaption>
+            <h3><span class="zh">贝壳海滩</span><span class="en">Seashell Beach</span></h3>
+            <p class="zh">看准退潮的空当，捡起三枚贝壳。</p><p class="en">Wait for the tide to pull back, then pick up three shells.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <a href="images/fair-street.webp"><img src="images/fair-street.webp" width="640" height="1392" alt="云朵摩天轮 · Cloud Ferris Wheel" loading="lazy"></a>
+          <figcaption>
+            <h3><span class="zh">云朵摩天轮</span><span class="en">Cloud Ferris Wheel</span></h3>
+            <p class="zh">从家一路往南，看到摩天轮就到游乐场了。</p><p class="en">Head south from home and look for the big wheel.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <a href="images/rescue.webp"><img src="images/rescue.webp" width="640" height="1392" alt="柯基获救了 · Rescue a corgi" loading="lazy"></a>
+          <figcaption>
+            <h3><span class="zh">柯基获救了</span><span class="en">Rescue a corgi</span></h3>
+            <p class="zh">手指一划戳破泡泡，小短腿就跟上来了。</p><p class="en">Swipe through the bubbles and a little corgi will follow you.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <a href="images/farm-carrots.webp"><img src="images/farm-carrots.webp" width="640" height="1392" alt="风车农场 · Windmill Farm" loading="lazy"></a>
+          <figcaption>
+            <h3><span class="zh">风车农场</span><span class="en">Windmill Farm</span></h3>
+            <p class="zh">第一下松土，第二下才拔得出萝卜。</p><p class="en">Loosen the soil first. Then give each carrot a tug.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <a href="images/city-game.webp"><img src="images/city-game.webp" width="640" height="1392" alt="不加班大厦 · Clock-Out Tower" loading="lazy"></a>
+          <figcaption>
+            <h3><span class="zh">不加班大厦</span><span class="en">Clock-Out Tower</span></h3>
+            <p class="zh">点一扇窗，隔壁也变了。试着让九扇窗都亮起来。</p><p class="en">One tap flips nearby lights, too. Can you light all nine windows?</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <a href="images/tree-arrival.webp"><img src="images/tree-arrival.webp" width="640" height="1392" alt="萤火森林 · Firefly Forest" loading="lazy"></a>
+          <figcaption>
+            <h3><span class="zh">萤火森林</span><span class="en">Firefly Forest</span></h3>
+            <p class="zh">追着三点萤光跑，给树屋送电。</p><p class="en">Catch three fireflies to power the treehouse.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <a href="images/tree-night.webp"><img src="images/tree-night.webp" width="640" height="1392" alt="森林初雪 · Snow in the woods" loading="lazy"></a>
+          <figcaption>
+            <h3><span class="zh">森林初雪</span><span class="en">Snow in the woods</span></h3>
+            <p class="zh">去气象台调一场雪，萤火虫也慢了下来。</p><p class="en">Dial up snow at the weather station to slow the fireflies.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <a href="images/tree-stars.webp"><img src="images/tree-stars.webp" width="640" height="1392" alt="漏水的纸船 · The Leaky Paper Boat" loading="lazy"></a>
+          <figcaption>
+            <h3><span class="zh">漏水的纸船</span><span class="en">The Leaky Paper Boat</span></h3>
+            <p class="zh">每条线只能走一次。换个天气再看，星图也会变。</p><p class="en">Trace each line once. Change the weather for a new constellation.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="outing">
+      <div class="container stops">
+        <h2><span class="zh">下一站，去哪儿？</span><span class="en">Where to next?</span></h2>
+        <div>
+          <h3><span class="zh">给街坊送一份鱼派</span><span class="en">Deliver a fish pie</span></h3>
+          <p class="zh">在麦香面包房接单，到池塘钓条鱼。包好派，等烤到金黄，跟着箭头找到收件人。手慢烤焦了？再来一次。</p>
+          <p class="en">Take an order at the bakery, catch a fish and bake the pie until golden. Follow the arrow to your customer. Burnt it? Try again.</p>
+        </div>
+        <div>
+          <h3><span class="zh">绕道解个谜</span><span class="en">Take a puzzle break</span></h3>
+          <p class="zh">帮街口的行人挪开堵路的车，在铃铛小学翻牌配对。到了河边，别忘了问问老周，谁把渡船缠住了。</p>
+          <p class="en">Slide parked cars out of a pedestrian’s way or match cards at school. Down by the river, ask the captain what’s holding up the ferry.</p>
+        </div>
+        <div>
+          <h3><span class="zh">约朋友一起散步</span><span class="en">Walk with friends</span></h3>
+          <p class="zh">在同一局域网里，最多四人可以同游。去好友身边会合，看看对方骑的是什么。任务和收藏各自保存。</p>
+          <p class="en">Up to four players can meet on the same local network. Jump to a friend’s side and check out their ride. Everyone keeps their own quests and collections.</p>
+        </div>
+        <img class="tide" src="images/tide.webp" alt="" width="98" height="98" loading="lazy">
+      </div>
+    </section>
+    <dialog aria-label="游戏截图 / Screenshots">
+      <button class="close" aria-label="关闭 / Close">×</button>
+      <button data-step="-1" aria-label="上一张 / Previous">←</button>
+      <img alt="">
+      <button data-step="1" aria-label="下一张 / Next">→</button>
+    </dialog>
+  </main>
+  <footer class="town-footer container">
+    <a data-page href="./../">© 2026 GameWander</a>
+    <a href="mailto:gongzhxu@gmail.com">gongzhxu@gmail.com</a>
+  </footer>
+</body>
+</html>
