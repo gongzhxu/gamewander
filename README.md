@@ -16,6 +16,10 @@ justdecide/
   index.html                # 我来定（JustDecide）介绍页（营销网址）
   support/index.html        # 我来定 技术支持
   privacy/index.html        # 我来定 隐私政策
+phototoolkit/
+  index.html                # 证件照小匠介绍页
+  support/index.html        # 常见问题与联系邮箱
+  privacy/index.html        # 隐私政策
 assets/style.css            # 共享样式
 ```
 
@@ -44,6 +48,14 @@ assets/style.css            # 共享样式
 | 隐私政策网址（中文） | `https://gongzhxu.github.io/gamewander/justdecide/privacy/` |
 | 隐私政策网址（英文） | `https://gongzhxu.github.io/gamewander/justdecide/privacy/?lang=en` |
 | 营销网址（可选） | `https://gongzhxu.github.io/gamewander/justdecide/` |
+
+**证件照小匠（PhotoToolkit）**
+
+| 字段 | 中文地址，英文请追加 `?lang=en` |
+| --- | --- |
+| 营销网址 | `https://gongzhxu.github.io/gamewander/phototoolkit/` |
+| 技术支持 | `https://gongzhxu.github.io/gamewander/phototoolkit/support/` |
+| 隐私政策 | `https://gongzhxu.github.io/gamewander/phototoolkit/privacy/` |
 
 > 页面默认显示简体中文，带 `?lang=en` 时显示英文，与 App Store Connect 的双语字段一一对应。
 
